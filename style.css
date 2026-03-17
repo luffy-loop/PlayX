@@ -1,0 +1,106 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #0f172a; /* clean dark */
+  color: #e2e8f0;
+  margin: 0;
+}
+
+/* TITLE */
+h1 {
+  margin-top: 20px;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin: 25px;
+}
+
+/* CARDS */
+.card {
+  padding: 15px;
+  width: 140px;
+  border-radius: 12px;
+  cursor: pointer;
+
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+
+  transition: 0.25s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  background: rgba(255,255,255,0.1);
+}
+
+/* GAME AREA */
+#gameArea {
+  margin-top: 30px;
+  padding: 20px;
+}
+
+/* BUTTONS */
+button {
+  padding: 10px 15px;
+  margin: 8px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background: #22c55e;
+  color: white;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #16a34a;
+}
+
+/* TIC TAC TOE */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  gap: 5px;
+  justify-content: center;
+}
+
+.cell {
+  width: 80px;
+  height: 80px;
+  background: #f1f5f9;
+  color: black;
+  font-size: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+/* CANVAS */
+canvas {
+  background: black;
+  margin-top: 15px;
+  border-radius: 10px;
+}
+
+/* SHOP */
+.shop-item {
+  padding: 15px;
+  margin: 10px auto;
+  width: 250px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.05);
+}
+
+.buy-btn {
+  background: gold;
+  color: black;
+}
+
+.buy-btn:hover {
+  background: orange;
+}

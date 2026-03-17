@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Game Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎮 Game Hub</h1>
+
+<div class="menu">
+  <div class="card" onclick="loadGame('guess')">🎯 Guess</div>
+  <div class="card" onclick="loadGame('rps')">✊ RPS</div>
+  <div class="card" onclick="loadGame('tic')">❌⭕ Tic</div>
+  <div class="card" onclick="loadGame('snake')">🐍 Snake</div>
+  <div class="card" onclick="loadGame('memory')">🧠 Memory</div>
+  <div class="card" onclick="loadGame('flappy')">🐦 Flappy</div>
+  <div class="card" onclick="showLeaderboard()">🏆 Score</div>
+  <div class="card" onclick="openShop()">🛒 Shop</div>
+</div>
+
+<div id="gameArea"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
